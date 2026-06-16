@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BrushMaster — Professional Painting</title>
+  <meta name="description" content="BrushMaster — interior, exterior, and commercial painting services." />
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrapper">
+      <a href="#hero" class="logo">BrushMaster</a>
+      <nav class="main-nav" id="mainNav">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container">
+        <h1>Painting done right.</h1>
+        <p class="lede">Interior, exterior, and commercial painting with a clean finish and an honest quote.</p>
+        <a href="#contact" class="btn">Get a Free Quote</a>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container narrow">
+        <h2>About</h2>
+        <p>BrushMaster is a small team of painters who care about clean lines, careful prep, and a tidy job site. We've been painting homes and businesses in the area since 1998.</p>
+      </div>
+    </section>
+
+    <section class="section alt" id="services">
+      <div class="container">
+        <h2>Services</h2>
+        <div class="grid-3">
+          <div class="card">
+            <h3>Interior</h3>
+            <p>Walls, ceilings, trim, and cabinetry.</p>
+          </div>
+          <div class="card">
+            <h3>Exterior</h3>
+            <p>Siding, doors, fences, and decks.</p>
+          </div>
+          <div class="card">
+            <h3>Commercial</h3>
+            <p>Offices, retail, and hospitality spaces.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="portfolio">
+      <div class="container">
+        <h2>Portfolio</h2>
+        <div class="gallery">
+          <figure style="background-image:url('https://images.unsplash.com/photo-1618220179428-22790b461013?w=800')"></figure>
+          <figure style="background-image:url('https://images.unsplash.com/photo-1572120360610-d971b9d7767c?w=800')"></figure>
+          <figure style="background-image:url('https://images.unsplash.com/photo-1497366216548-37526070297c?w=800')"></figure>
+          <figure style="background-image:url('https://images.unsplash.com/photo-1616137466211-f939a420be84?w=800')"></figure>
+          <figure style="background-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800')"></figure>
+          <figure style="background-image:url('https://images.unsplash.com/photo-1604328698692-f76ea9498e76?w=800')"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="testimonials">
+      <div class="container narrow">
+        <h2>Reviews</h2>
+        <blockquote>
+          <p>"BrushMaster transformed our 1920s home with such care. The prep work alone was meticulous."</p>
+          <cite>Sarah &amp; Mark Davenport</cite>
+        </blockquote>
+        <blockquote>
+          <p>"They painted our entire office over a long weekend without missing a deadline or a detail."</p>
+          <cite>Priya N., Lattice Co.</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container narrow">
+        <h2>Contact</h2>
+        <p>Tell us about your project — we'll send a free quote within 24 hours.</p>
+        <form id="contactForm" novalidate>
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button type="submit" class="btn">Send</button>
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© <span id="year"></span> BrushMaster</span>
+      <span>hello@brushmaster.com · (555) 123-4567</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
