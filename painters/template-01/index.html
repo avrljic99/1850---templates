@@ -5,118 +5,238 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>BrushMaster — Professional Painting</title>
   <meta name="description" content="BrushMaster — interior, exterior, and commercial painting services." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
   <header class="site-header" id="siteHeader">
     <div class="container nav-wrapper">
       <a href="#hero" class="logo">BrushMaster</a>
-      <nav class="main-nav" id="mainNav">
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#portfolio">Portfolio</a>
-        <a href="#testimonials">Reviews</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
-        <span></span><span></span><span></span>
-      </button>
+      <a href="#contact" class="btn btn-primary nav-cta">Get a free quote</a>
     </div>
   </header>
 
   <main>
     <section class="hero" id="hero">
-      <div class="container">
-        <h1>Painting done right.</h1>
-        <p class="lede">Interior, exterior, and commercial painting with a clean finish and an honest quote.</p>
-        <a href="#contact" class="btn">Get a Free Quote</a>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 class="display">
+            Painting <span class="accent">done&nbsp;right,</span> every brushstroke
+          </h1>
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">Get a free quote</a>
+            <a href="#portfolio" class="btn btn-outline">View our work</a>
+          </div>
+        </div>
+        <div class="hero-side">
+          <p class="lede">Interior, exterior, and commercial painting with a clean finish and an honest quote — delivered on schedule by a small, careful team.</p>
+          <div class="hero-proof">
+            <div class="avatar-stack" aria-hidden="true">
+              <img src="https://i.pravatar.cc/64?img=12" alt="" />
+              <img src="https://i.pravatar.cc/64?img=47" alt="" />
+              <img src="https://i.pravatar.cc/64?img=33" alt="" />
+              <img src="https://i.pravatar.cc/64?img=68" alt="" />
+            </div>
+            <div class="proof-text">
+              <span class="proof-stars" aria-hidden="true">★ ★ ★ ★ ★</span>
+              <span>Trusted by <b>120+</b> Oslo homes</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container hero-stats-wrap">
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="hero-stat-num" data-count="120" data-suffix="+">0</span>
+            <span class="hero-stat-label">completed<br/>projects</span>
+          </div>
+          <span class="stat-divider" aria-hidden="true"></span>
+          <div class="hero-stat">
+            <span class="hero-stat-num" data-count="10" data-suffix="+">0</span>
+            <span class="hero-stat-label">years of<br/>craftsmanship</span>
+          </div>
+          <span class="stat-divider" aria-hidden="true"></span>
+          <div class="hero-stat">
+            <span class="hero-stat-num" data-count="98" data-suffix="%">0</span>
+            <span class="hero-stat-label">customer<br/>satisfaction</span>
+          </div>
+          <span class="stat-divider" aria-hidden="true"></span>
+          <div class="hero-stat">
+            <span class="hero-stat-num" data-count="100" data-suffix="%">0</span>
+            <span class="hero-stat-label">on-time<br/>delivery</span>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="section" id="about">
-      <div class="container narrow">
-        <h2>About</h2>
-        <p>BrushMaster is a small team of painters who care about clean lines, careful prep, and a tidy job site. We've been painting homes and businesses in the area since 1998.</p>
-      </div>
-    </section>
-
-    <section class="section alt" id="services">
+<section class="section section-pull bg-white" id="services">
       <div class="container">
-        <h2>Services</h2>
+        <header class="section-head section-head-center">
+          <span class="eyebrow">Services</span>
+          <h2 class="heading-lg">What we do</h2>
+        </header>
         <div class="grid-3">
-          <div class="card">
-            <h3>Interior</h3>
-            <p>Walls, ceilings, trim, and cabinetry.</p>
-          </div>
-          <div class="card">
-            <h3>Exterior</h3>
-            <p>Siding, doors, fences, and decks.</p>
-          </div>
-          <div class="card">
-            <h3>Commercial</h3>
-            <p>Offices, retail, and hospitality spaces.</p>
-          </div>
+          <article class="card card-white service-card">
+            <div class="service-media" style="background-image:url('https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=900')">
+              <span class="price-chip">from 250 kr/m²</span>
+            </div>
+            <h3 class="heading-sm">Wall painting</h3>
+            <p class="service-desc">Interior and exterior walls finished in your colour of choice with clean lines and even coverage.</p>
+          </article>
+          <article class="card card-white service-card">
+            <div class="service-media" style="background-image:url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=900')">
+              <span class="price-chip">from 180 kr/m²</span>
+            </div>
+            <h3 class="heading-sm">Wall plastering</h3>
+            <p class="service-desc">Smooth skim coating that fills cracks, levels surfaces, and prepares walls for a flawless paint finish.</p>
+          </article>
+          <article class="card card-white service-card">
+            <div class="service-media" style="background-image:url('https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=900')">
+              <span class="price-chip">from 120 kr/m²</span>
+            </div>
+            <h3 class="heading-sm">Wall impregnation</h3>
+            <p class="service-desc">Water-repellent sealing that protects exterior walls from moisture, mildew, and weather damage.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="section" id="portfolio">
+    <section class="section section-pull bg-mist" id="portfolio">
       <div class="container">
-        <h2>Portfolio</h2>
+        <header class="section-head section-head-center">
+          <span class="eyebrow">Portfolio</span>
+          <h2 class="heading-lg">Recent work</h2>
+        </header>
         <div class="gallery">
-          <figure style="background-image:url('https://images.unsplash.com/photo-1618220179428-22790b461013?w=800')"></figure>
-          <figure style="background-image:url('https://images.unsplash.com/photo-1572120360610-d971b9d7767c?w=800')"></figure>
-          <figure style="background-image:url('https://images.unsplash.com/photo-1497366216548-37526070297c?w=800')"></figure>
-          <figure style="background-image:url('https://images.unsplash.com/photo-1616137466211-f939a420be84?w=800')"></figure>
-          <figure style="background-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800')"></figure>
-          <figure style="background-image:url('https://images.unsplash.com/photo-1604328698692-f76ea9498e76?w=800')"></figure>
+          <div class="compare">
+            <div class="compare-before" style="background-image:url('https://images.unsplash.com/photo-1503594384566-461fe158e797?w=1000')"></div>
+            <div class="compare-after" style="background-image:url('https://images.unsplash.com/photo-1618220179428-22790b461013?w=1000')"></div>
+            <button class="compare-handle" aria-label="Drag to compare"><span></span></button>
+            <span class="compare-tag compare-tag-before">Before</span>
+            <span class="compare-tag compare-tag-after">After</span>
+          </div>
+          <div class="compare">
+            <div class="compare-before" style="background-image:url('https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?w=1000')"></div>
+            <div class="compare-after" style="background-image:url('https://images.unsplash.com/photo-1572120360610-d971b9d7767c?w=1000')"></div>
+            <button class="compare-handle" aria-label="Drag to compare"><span></span></button>
+            <span class="compare-tag compare-tag-before">Before</span>
+            <span class="compare-tag compare-tag-after">After</span>
+          </div>
+          <div class="compare">
+            <div class="compare-before" style="background-image:url('https://images.unsplash.com/photo-1497366672149-e5e4b4d34eb3?w=1000')"></div>
+            <div class="compare-after" style="background-image:url('https://images.unsplash.com/photo-1497366216548-37526070297c?w=1000')"></div>
+            <button class="compare-handle" aria-label="Drag to compare"><span></span></button>
+            <span class="compare-tag compare-tag-before">Before</span>
+            <span class="compare-tag compare-tag-after">After</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section alt" id="testimonials">
-      <div class="container narrow">
-        <h2>Reviews</h2>
-        <blockquote>
-          <p>"BrushMaster transformed our 1920s home with such care. The prep work alone was meticulous."</p>
-          <cite>Sarah &amp; Mark Davenport</cite>
-        </blockquote>
-        <blockquote>
-          <p>"They painted our entire office over a long weekend without missing a deadline or a detail."</p>
-          <cite>Priya N., Lattice Co.</cite>
-        </blockquote>
+    <section class="section section-pull bg-white" id="testimonials">
+      <div class="container">
+        <header class="section-head section-head-center">
+          <div class="chip-row chip-row-center">
+            <span class="chip">
+              <span class="chip-star">★</span>
+              4.9 · 100 reviews
+            </span>
+          </div>
+          <h2 class="heading-lg">Trusted by 120+ clients</h2>
+        </header>
+        <div class="reviews">
+          <article class="review-card">
+            <header class="review-head">
+              <img class="review-avatar" src="https://i.pravatar.cc/96?img=12" alt="" />
+              <div>
+                <strong>Sarah Davenport</strong>
+                <span>Homeowner at <b>Oak Hill</b></span>
+              </div>
+            </header>
+            <p class="review-body">BrushMaster transformed our 1920s home with such care. The prep work alone was meticulous — and the final finish is showroom quality.</p>
+          </article>
+
+          <article class="review-card">
+            <header class="review-head">
+              <img class="review-avatar" src="https://i.pravatar.cc/96?img=47" alt="" />
+              <div>
+                <strong>Priya Natarajan</strong>
+                <span>Office Manager at <b>Lattice Co.</b></span>
+              </div>
+            </header>
+            <p class="review-body">They painted our entire office over a long weekend without missing a deadline or a detail. Professional from quote to clean-up — would hire again in a heartbeat.</p>
+          </article>
+
+          <article class="review-card">
+            <header class="review-head">
+              <img class="review-avatar" src="https://i.pravatar.cc/96?img=33" alt="" />
+              <div>
+                <strong>James O'Connell</strong>
+                <span>Homeowner at <b>Riverside</b></span>
+              </div>
+            </header>
+            <p class="review-body">I called three painters. BrushMaster was the only crew who actually listened to what I wanted. The color consulting was worth it on its own.</p>
+          </article>
+
+          <article class="review-card">
+            <header class="review-head">
+              <img class="review-avatar" src="https://i.pravatar.cc/96?img=68" alt="" />
+              <div>
+                <strong>Ben Warren</strong>
+                <span>Owner at <b>Snowpilot Café</b></span>
+              </div>
+            </header>
+            <p class="review-body">We needed our café repainted between Sunday close and Tuesday open. They nailed it — clean lines, no smell, no mess. Customers noticed the day we reopened.</p>
+          </article>
+
+          <article class="review-card">
+            <header class="review-head">
+              <img class="review-avatar" src="https://i.pravatar.cc/96?img=49" alt="" />
+              <div>
+                <strong>Amir Prodensky</strong>
+                <span>CEO at <b>Strada Studios</b></span>
+              </div>
+            </header>
+            <p class="review-body">Highly recommend. They came in with a clear plan, finished a day early, and the studio looks completely new. Easiest contractor experience we've had.</p>
+          </article>
+
+          <article class="review-card">
+            <header class="review-head">
+              <img class="review-avatar" src="https://i.pravatar.cc/96?img=15" alt="" />
+              <div>
+                <strong>Tal Feld</strong>
+                <span>Homeowner at <b>Echo Park</b></span>
+              </div>
+            </header>
+            <p class="review-body">We did the full exterior plus trim. Exceeded our expectations on every front. Amazing support throughout — they walked us through every choice.</p>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section class="section" id="contact">
-      <div class="container narrow">
-        <h2>Contact</h2>
-        <p>Tell us about your project — we'll send a free quote within 24 hours.</p>
-        <form id="contactForm" novalidate>
-          <label>
-            <span>Name</span>
-            <input type="text" name="name" required />
-          </label>
-          <label>
-            <span>Email</span>
-            <input type="email" name="email" required />
-          </label>
-          <label>
-            <span>Message</span>
-            <textarea name="message" rows="4" required></textarea>
-          </label>
-          <button type="submit" class="btn">Send</button>
-          <p class="form-status" id="formStatus" aria-live="polite"></p>
-        </form>
+    <section class="section section-pull bg-dark" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <span class="eyebrow eyebrow-light">Contact</span>
+          <h2 class="display light">Let's bring your <span class="muted-light">vision to life</span></h2>
+          <p class="body-lg light">Tell us about your project — we'll send a free, no-pressure quote within 24 hours.</p>
+          <a href="mailto:hello@brushmaster.no" class="btn btn-primary contact-cta">Get a free quote</a>
+          <ul class="contact-list">
+            <li><span>Phone</span><a href="tel:+4722123456">+47 22 12 34 56</a></li>
+            <li><span>Email</span><a href="mailto:hello@brushmaster.no">hello@brushmaster.no</a></li>
+            <li><span>Location</span><span>Storgata 17, 0182 Oslo</span></li>
+          </ul>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
+    <div class="container footer-row">
       <span>© <span id="year"></span> BrushMaster</span>
-      <span>hello@brushmaster.com · (555) 123-4567</span>
+      <span>hello@brushmaster.no · +47 22 12 34 56</span>
     </div>
   </footer>
 

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — BrushMaster</title>
+  <meta name="description" content="See our recent painting projects across Oslo." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">BrushMaster</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="projects.html" class="active">Projects</a>
+        <a href="about.html">About us</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="contact.html" class="btn btn-primary nav-cta">Get a free quote</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="inner-hero">
+      <div class="container">
+        <p class="inner-hero-eyebrow">Projects</p>
+        <h1 class="inner-hero-title">Recent work</h1>
+        <p class="inner-hero-lede">A selection of recent interior, exterior, and commercial repaints across Oslo. Drag any slider to see the same wall on two different days.</p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         FILTER + LIST
+         ========================================================= -->
+    <section class="section projects-list-section">
+      <div class="container">
+        <header class="projects-list-head">
+          <div class="filter-row" id="projectFilters" role="tablist">
+            <button class="filter-chip active" data-filter="all" type="button">All <span class="filter-count">(9)</span></button>
+            <button class="filter-chip" data-filter="interior" type="button">Interior <span class="filter-count">(3)</span></button>
+            <button class="filter-chip" data-filter="exterior" type="button">Exterior <span class="filter-count">(4)</span></button>
+            <button class="filter-chip" data-filter="commercial" type="button">Commercial <span class="filter-count">(2)</span></button>
+          </div>
+        </header>
+
+        <div class="project-grid" id="projectGallery">
+          <article class="project-item" data-category="interior">
+            <div class="compare">
+              <div class="compare-before" style="background-image:url('https://images.unsplash.com/photo-1503594384566-461fe158e797?w=1000')"></div>
+              <div class="compare-after" style="background-image:url('https://images.unsplash.com/photo-1618220179428-22790b461013?w=1000')"></div>
+              <button class="compare-handle" aria-label="Drag to compare"><span></span></button>
+              <span class="compare-tag compare-tag-before">Before</span>
+              <span class="compare-tag compare-tag-after">After</span>
+            </div>
+            <footer class="project-foot">
+              <div>
+                <h3>Frogner townhouse</h3>
+                <span class="project-meta"><span class="meta-cat">Interior</span><span class="meta-sep"> · </span>Wall painting · 2024</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="project-item" data-category="exterior">
+            <div class="compare">
+              <div class="compare-before" style="background-image:url('https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?w=1000')"></div>
+              <div class="compare-after" style="background-image:url('https://images.unsplash.com/photo-1572120360610-d971b9d7767c?w=1000')"></div>
+              <button class="compare-handle" aria-label="Drag to compare"><span></span></button>
+              <span class="compare-tag compare-tag-before">Before</span>
+              <span class="compare-tag compare-tag-after">After</span>
+            </div>
+            <footer class="project-foot">
+              <div>
+                <h3>Nesodden cottage</h3>
+                <span class="project-meta"><span class="meta-cat">Exterior</span><span class="meta-sep"> · </span>Impregnation · 2024</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="project-item" data-category="commercial">
+            <div class="compare">
+              <div class="compare-before" style="background-image:url('https://images.unsplash.com/photo-1497366672149-e5e4b4d34eb3?w=1000')"></div>
+              <div class="compare-after" style="background-image:url('https://images.unsplash.com/photo-1497366216548-37526070297c?w=1000')"></div>
+              <button class="compare-handle" aria-label="Drag to compare"><span></span></button>
+              <span class="compare-tag compare-tag-before">Before</span>
+              <span class="compare-tag compare-tag-after">After</span>
+            </div>
+            <footer class="project-foot">
+              <div>
+                <h3>Lattice HQ</h3>
+                <span class="project-meta"><span class="meta-cat">Commercial</span><span class="meta-sep"> · </span>Office repaint · 2024</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="project-item" data-category="exterior">
+            <div class="compare">
+              <div class="compare-before" style="background-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1000')"></div>
+              <div class="compare-after" style="background-image:url('https://images.unsplash.com/photo-1616137466211-f939a420be84?w=1000')"></div>
+              <button class="compare-handle" aria-label="Drag to compare"><span></span></button>
+              <span class="compare-tag compare-tag-before">Before</span>
+              <span class="compare-tag compare-tag-after">After</span>
+            </div>
+            <footer class="project-foot">
+              <div>
+                <h3>Holmenkollen villa</h3>
+                <span class="project-meta"><span class="meta-cat">Exterior</span><span class="meta-sep"> · </span>Full repaint · 2023</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="project-item" data-category="commercial">
+            <div class="compare">
+              <div class="compare-before" style="background-image:url('https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1000')"></div>
+              <div class="compare-after" style="background-image:url('https://images.unsplash.com/photo-1604328698692-f76ea9498e76?w=1000')"></div>
+              <button class="compare-handle" aria-label="Drag to compare"><span></span></button>
+              <span class="compare-tag compare-tag-before">Before</span>
+              <span class="compare-tag compare-tag-after">After</span>
+            </div>
+            <footer class="project-foot">
+              <div>
+                <h3>Snowpilot Café</h3>
+                <span class="project-meta"><span class="meta-cat">Commercial</span><span class="meta-sep"> · </span>Weekend job · 2023</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="project-item" data-category="interior">
+            <div class="compare">
+              <div class="compare-before" style="background-image:url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1000')"></div>
+              <div class="compare-after" style="background-image:url('https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=1000')"></div>
+              <button class="compare-handle" aria-label="Drag to compare"><span></span></button>
+              <span class="compare-tag compare-tag-before">Before</span>
+              <span class="compare-tag compare-tag-after">After</span>
+            </div>
+            <footer class="project-foot">
+              <div>
+                <h3>Majorstuen kitchen</h3>
+                <span class="project-meta"><span class="meta-cat">Interior</span><span class="meta-sep"> · </span>Cabinet respray · 2023</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="project-item" data-category="exterior">
+            <div class="compare">
+              <div class="compare-before" style="background-image:url('https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1000')"></div>
+              <div class="compare-after" style="background-image:url('https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1000')"></div>
+              <button class="compare-handle" aria-label="Drag to compare"><span></span></button>
+              <span class="compare-tag compare-tag-before">Before</span>
+              <span class="compare-tag compare-tag-after">After</span>
+            </div>
+            <footer class="project-foot">
+              <div>
+                <h3>Bygdøy boathouse</h3>
+                <span class="project-meta"><span class="meta-cat">Exterior</span><span class="meta-sep"> · </span>Cedar oil · 2023</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="project-item" data-category="interior">
+            <div class="compare">
+              <div class="compare-before" style="background-image:url('https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=1000')"></div>
+              <div class="compare-after" style="background-image:url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1000')"></div>
+              <button class="compare-handle" aria-label="Drag to compare"><span></span></button>
+              <span class="compare-tag compare-tag-before">Before</span>
+              <span class="compare-tag compare-tag-after">After</span>
+            </div>
+            <footer class="project-foot">
+              <div>
+                <h3>Grünerløkka loft</h3>
+                <span class="project-meta"><span class="meta-cat">Interior</span><span class="meta-sep"> · </span>Plaster &amp; paint · 2023</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="project-item" data-category="exterior">
+            <div class="compare">
+              <div class="compare-before" style="background-image:url('https://images.unsplash.com/photo-1518780664697-55e3ad937233?w=1000')"></div>
+              <div class="compare-after" style="background-image:url('https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=1000')"></div>
+              <button class="compare-handle" aria-label="Drag to compare"><span></span></button>
+              <span class="compare-tag compare-tag-before">Before</span>
+              <span class="compare-tag compare-tag-after">After</span>
+            </div>
+            <footer class="project-foot">
+              <div>
+                <h3>Asker family home</h3>
+                <span class="project-meta"><span class="meta-cat">Exterior</span><span class="meta-sep"> · </span>Trim repaint · 2022</span>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-pull bg-white reviews-section">
+      <div class="container reviews-stacked">
+        <div class="stacked-bg">
+          <p class="eyebrow stacked-eyebrow">Testimonials</p>
+          <h2 class="stacked-title">What clients say <br/>about BrushMaster</h2>
+        </div>
+        <div class="stacked-cards">
+          <article class="stacked-card" style="--col: 1 / 5; --row: 1;">
+            <p class="stacked-body">BrushMaster revamped our 1920s home and the result is remarkable. The prep work was meticulous and the final finish is showroom quality.</p>
+            <footer class="stacked-footer"><img src="https://i.pravatar.cc/96?img=12" alt="" /><div><strong>Sarah Davenport</strong><span>Homeowner at <b>Oak Hill</b></span></div></footer>
+          </article>
+          <article class="stacked-card" style="--col: 9 / 13; --row: 2;">
+            <p class="stacked-body">BrushMaster is absolutely great to work with. The team is skilled, communicates well, and delivered on time, every time. Their transparency from the first interaction made the difference.</p>
+            <footer class="stacked-footer"><img src="https://i.pravatar.cc/96?img=49" alt="" /><div><strong>Amir Prodensky</strong><span>CEO at <b>Strada Studios</b></span></div></footer>
+          </article>
+          <article class="stacked-card" style="--col: 4 / 8; --row: 3;">
+            <p class="stacked-body">The crew is responsive and welcomes feedback. They painted our entire office over a long weekend without missing a deadline — would hire again in a heartbeat.</p>
+            <footer class="stacked-footer"><img src="https://i.pravatar.cc/96?img=47" alt="" /><div><strong>Priya Natarajan</strong><span>Office Manager at <b>Lattice Co.</b></span></div></footer>
+          </article>
+          <article class="stacked-card" style="--col: 1 / 5; --row: 4;">
+            <p class="stacked-body">Working with BrushMaster elevated our home to a whole new level. Their attention to detail made every step pleasing. We're thrilled with the result.</p>
+            <footer class="stacked-footer"><img src="https://i.pravatar.cc/96?img=33" alt="" /><div><strong>James O'Connell</strong><span>Homeowner at <b>Riverside</b></span></div></footer>
+          </article>
+          <article class="stacked-card" style="--col: 9 / 13; --row: 5;">
+            <p class="stacked-body">BrushMaster is our partner for every renovation. They create beautiful finishes, kind and helpful in communication. We've worked with them for a year and hope to continue.</p>
+            <footer class="stacked-footer"><img src="https://i.pravatar.cc/96?img=68" alt="" /><div><strong>Ben Warren</strong><span>Owner at <b>Snowpilot Café</b></span></div></footer>
+          </article>
+          <article class="stacked-card" style="--col: 4 / 8; --row: 6;">
+            <p class="stacked-body">Hatypo-level service. They listened, painted, and finished a day early. The studio looks completely new. Easiest contractor experience we've had.</p>
+            <footer class="stacked-footer"><img src="https://i.pravatar.cc/96?img=15" alt="" /><div><strong>Tal Feld</strong><span>Homeowner at <b>Echo Park</b></span></div></footer>
+          </article>
+          <article class="stacked-card" style="--col: 1 / 5; --row: 7;">
+            <p class="stacked-body">Endless attention, follow-through on their promises, and a quality of work that is very high. Highly recommend working with them!</p>
+            <footer class="stacked-footer"><img src="https://i.pravatar.cc/96?img=53" alt="" /><div><strong>Moaz Helland</strong><span>Founder at <b>Thinkturkey</b></span></div></footer>
+          </article>
+          <article class="stacked-card" style="--col: 8 / 12; --row: 7;">
+            <p class="stacked-body">Their work is grateful and worth recommending. Such a great team to find in Oslo.</p>
+            <footer class="stacked-footer"><img src="https://i.pravatar.cc/96?img=22" alt="" /><div><strong>Zoe Perovic</strong><span>Founder at <b>Strikewell</b></span></div></footer>
+          </article>
+          <article class="stacked-card" style="--col: 9 / 13; --row: 8;">
+            <p class="stacked-body">BrushMaster captured our vision and turned it into a stunning result. The team was creative, responsive, and a pleasure to work with.</p>
+            <footer class="stacked-footer"><img src="https://i.pravatar.cc/96?img=60" alt="" /><div><strong>Antonio Rossi</strong><span>CEO at <b>Solventlife</b></span></div></footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="editorial-footer">
+    <div class="container">
+      <div class="editorial-footer-top">
+        <div class="editorial-footer-contact">
+          <p class="footer-lead">A small Oslo crew painting homes and businesses with a steady, careful hand.</p>
+          <p class="footer-tag">Contact</p>
+          <a href="tel:+4722123456">+47 22 12 34 56</a>
+          <a href="mailto:hello@brushmaster.no">hello@brushmaster.no</a>
+          <p class="footer-tag">Studio</p>
+          <a>Storgata 17, 0182 Oslo</a>
+        </div>
+        <div class="editorial-footer-nav">
+          <div class="editorial-footer-col">
+            <h3>Pages</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+          </div>
+          <div class="editorial-footer-col">
+            <h3>Services</h3>
+            <a href="services.html">Wall painting</a>
+            <a href="services.html">Plastering</a>
+            <a href="services.html">Impregnation</a>
+            <a href="services.html">Decorative finishes</a>
+            <a href="services.html">Colour consulting</a>
+          </div>
+          <div class="editorial-footer-col">
+            <h3>Coverage</h3>
+            <a>Oslo</a>
+            <a>Bærum</a>
+            <a>Asker</a>
+            <a>Nesodden</a>
+          </div>
+          <div class="editorial-footer-col">
+            <h3>Help</h3>
+            <a href="#">Warranty</a>
+            <a href="#">FAQ</a>
+            <a href="#">Privacy</a>
+          </div>
+          <div class="editorial-footer-col">
+            <h3>Social</h3>
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+      <div class="editorial-footer-brand">
+        <h2 class="editorial-footer-mega">BrushMaster</h2>
+        <a href="contact.html" class="editorial-footer-cta">Submit inquiry</a>
+      </div>
+      <div class="editorial-footer-meta">
+        <span>© <span id="year"></span> BrushMaster · Org.nr 987 654 321</span>
+        <span>Licensed · Bonded · Insured</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=2"></script>
+</body>
+</html>
